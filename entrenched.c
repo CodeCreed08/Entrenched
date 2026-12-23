@@ -1,5 +1,3 @@
-/* ENTRENCHED - terminal mining game
- * Compile: gcc entrenched.c -o entrenched.exe */
 #include <stdio.h>
 #include <stdlib.h>   /* rand, system */
 #include <time.h>     /* random seed */
